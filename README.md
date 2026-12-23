@@ -1,11 +1,4 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/brand/artcraft-logo-white.svg">
-    <img alt="ArtCraft" src="docs/brand/artcraft-logo.svg" width="200">
-  </picture>
-</p>
-
-<p align="center">
   <img src="assets/app-icon/hicolor/256x256/apps/ai.storyteller.boxcraft.png" width="128" height="128" alt="BoxCraft icon: an engraved tortoise on a blue tile">
 </p>
 
